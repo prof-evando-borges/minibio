@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Evando Borges</title>
+  <meta name="description" content="Mini biografia de profissional de tecnologia: experiência, projetos, habilidades e contatos." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nome da Pessoa — Mini Bio" />
+  <meta property="og:description" content="Profissional de tecnologia. Experiência, projetos e contatos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="profile.png" />
+  <style>
+    :root{
+      --bg:#0b1220;           /* fundo escuro elegante */
+      --card:#0f172aCC;       /* cartão “glass” */
+      --soft:#94a3b8;         /* texto suave */
+      --text:#e2e8f0;         /* texto principal */
+      --brand:#0ea5e9;        /* ciano */
+      --brand-2:#8b5cf6;      /* roxo */
+      --ok:#10b981;           /* verde */
+      --warn:#f59e0b;         /* âmbar */
+      --radius:22px;
+      --shadow: 0 10px 30px rgba(0,0,0,.30);
+    }
+    /* Reset essencial */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1000px 600px at 10% -10%, #0ea5e955, transparent 60%),
+        radial-gradient(800px 500px at 110% 10%, #8b5cf633, transparent 60%),
+        var(--bg);
+      background-attachment: fixed;
+    }
+    a{color:var(--brand); text-decoration:none}
+    a:hover{opacity:.9}
+    img{max-width:100%; display:block}
+
+    /* Layout */
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:24px}
+    .avatar{
+      width:128px;height:128px;border-radius:50%;
+      border:3px solid #ffffff22; box-shadow:var(--shadow); object-fit:cover;
+    }
+    .title h1{margin:0;font-size:clamp(28px,4vw,40px);letter-spacing:.2px}
+    .title p{margin:6px 0 0;color:var(--soft)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .tag{
+      background: linear-gradient(135deg, #0ea5e933, #8b5cf633);
+      border:1px solid #ffffff22; color:#e5f6ff;
+      padding:6px 10px; border-radius:999px; font-size:13px
+    }
+
+    nav{
+      margin:28px 0 18px; display:flex; gap:14px; flex-wrap:wrap
+    }
+    .pill{
+      padding:10px 14px; border-radius:999px;
+      background:#ffffff0f; border:1px solid #ffffff22; color:#e2e8f0
+    }
+    .pill:hover, .pill:focus{outline:none; border-color:#ffffff55; background:#ffffff1a}
+
+    .grid{display:grid; gap:24px; grid-template-columns:repeat(12,1fr)}
+    .card{
+      grid-column: span 12;
+      background:linear-gradient(180deg, var(--card), #0b1220cc);
+      border:1px solid #ffffff22; border-radius:var(--radius); padding:22px;
+      box-shadow:var(--shadow); backdrop-filter: blur(6px);
+    }
+    .card h2{margin:0 0 10px; font-size:22px}
+    .list{margin:0;padding-left:18px}
+    .kpis{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+    .kpi{
+      background:#ffffff10; border:1px solid #ffffff22; border-radius:16px; padding:12px 14px;
+      min-width:160px
+    }
+    .kpi b{display:block;font-size:20px}
+    .projects{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .project{
+      border:1px solid #ffffff22; background:#070b14; border-radius:16px; padding:16px
+    }
+    .project h3{margin:0 0 6px;font-size:18px}
+    .project p{margin:0;color:var(--soft);font-size:14px}
+    footer{
+      margin:36px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; color:var(--soft)
+    }
+    .cta{
+      display:inline-block; padding:12px 16px; border-radius:12px; font-weight:600;
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      color:white; border:none
+    }
+    .cta:hover{transform: translateY(-1px)}
+    /* Responsivo */
+    @media (min-width:860px){
+      .card.span-7{grid-column: span 7}
+      .card.span-5{grid-column: span 5}
+      .card.span-6{grid-column: span 6}
+    }
+    /* Acessibilidade */
+    :focus-visible{outline:2px dashed var(--brand); outline-offset:3px}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Nome da Pessoa",
+    "jobTitle":"Arquiteto(a) de Soluções",
+    "image":"profile.png",
+    "url":"https://seu-dominio.com",
+    "sameAs":["https://www.linkedin.com/in/usuario","https://github.com/usuario"]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Cabeçalho -->
+    <header>
+      <img src="profile.png" alt="Foto de perfil de Nome da Pessoa" class="avatar" />
+      <div class="title">
+        <h1>Nome da Pessoa</h1>
+        <p>Arquiteto(a) de Soluções • Cloud & DevOps • Segurança</p>
+        <div class="tags">
+          <span class="tag">AWS • Azure • GCP</span>
+          <span class="tag">Kubernetes • Terraform</span>
+          <span class="tag">Arquiteturas: Microserviços & Serverless</span>
+        </div>
+        <nav aria-label="Links rápidos">
+          <a class="pill" href="#sobre">Sobre</a>
+          <a class="pill" href="#habilidades">Habilidades</a>
+          <a class="pill" href="#projetos">Projetos</a>
+          <a class="pill" href="#contato">Contato</a>
+          <a class="pill" href="cv.pdf" target="_blank" rel="noopener">Baixar CV</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="grid">
+      <section id="sobre" class="card span-7" aria-labelledby="h-sobre">
+        <h2 id="h-sobre">Sobre</h2>
+        <p>
+          Profissional de tecnologia com foco em arquitetura de soluções, nuvem e plataformas distribuídas.
+          Experiência em grandes ambientes regulados, integração entre sistemas e governança de dados.
+          Apaixonado(a) por criar soluções simples para problemas complexos.
+        </p>
+        <div class="kpis" role="list">
+          <div class="kpi" role="listitem"><b>18+ anos</b> de experiência</div>
+          <div class="kpi" role="listitem"><b>50+</b> projetos entregues</div>
+          <div class="kpi" role="listitem"><b>10</b> certificações cloud</div>
+        </div>
+      </section>
+
+      <section id="habilidades" class="card span-5" aria-labelledby="h-hab">
+        <h2 id="h-hab">Habilidades</h2>
+        <ul class="list">
+          <li>Cloud (AWS, Azure, GCP) • Redes • Segurança • IAM</li>
+          <li>Arquiteturas: Microserviços, EDA, Serverless</li>
+          <li>Infra como Código: Terraform, CloudFormation</li>
+          <li>Contêineres: Docker, Kubernetes (EKS/AKS/GKE)</li>
+          <li>Observabilidade: Prometheus, Grafana, OpenTelemetry</li>
+        </ul>
+      </section>
+
+      <section id="projetos" class="card span-12" aria-labelledby="h-proj">
+        <h2 id="h-proj">Projetos em Destaque</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Plataforma de Integração</h3>
+            <p>API Gateway + EDA (Kafka) para integração com parceiros. 10k req/s.</p>
+          </article>
+          <article class="project">
+            <h3>Observabilidade Unificada</h3>
+            <p>Stack de métricas, logs e tracing com SLOs e alertas pró-ativos.</p>
+          </article>
+          <article class="project">
+            <h3>Jornada Serverless</h3>
+            <p>Automação de processos com funções e filas. Redução de custos em 60%.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato" class="card span-12" aria-labelledby="h-contato">
+        <h2 id="h-contato">Contato</h2>
+        <p>
+          📧 <a href="mailto:seu.email@exemplo.com">seu.email@exemplo.com</a> &nbsp;|&nbsp;
+          💼 <a href="https://www.linkedin.com/in/usuario" target="_blank" rel="noopener">LinkedIn</a> &nbsp;|&nbsp;
+          💻 <a href="https://github.com/usuario" target="_blank" rel="noopener">GitHub</a>
+        </p>
+        <p><a class="cta" href="cv.pdf" target="_blank" rel="noopener">Baixar CV (PDF)</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> • Nome da Pessoa</span>
+      <span>Feito com HTML/CSS • Hospedado no Amazon S3</span>
+    </footer>
+  </div>
+
+  <script>
+    // Atualiza ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
