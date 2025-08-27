@@ -71,18 +71,3 @@ Acesse a URL em **Properties → Static website hosting**, por exemplo:
 ```
 http://SEU-BUCKET.s3-website-REGIAO.amazonaws.com
 ```
-
----
-
-## 🔐 Alternativa segura (produção)
-- Mantenha o bucket **privado**.  
-- Crie uma distribuição **CloudFront + OAC**.  
-- O CloudFront gerará a política de acesso ao bucket automaticamente.  
-- Benefícios: HTTPS, cache global, logs e controle de acesso.
-
----
-
-## 🚀 Troubleshooting
-- **403 Forbidden** → Permissões incorretas (veja *Block Public Access* e *Bucket Policy*).  
-- **404 Not Found** → Verifique se `index.html` está no raiz.  
-- **Arquivos não abrem** → Confirme o *Content-Type* ao subir (HTML, imagens, etc.).  
